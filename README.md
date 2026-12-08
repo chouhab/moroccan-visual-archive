@@ -1,30 +1,37 @@
-
 # 🇲🇦 Moroccan Visual Archive
 
-A personal space inspired by Morocco.
+A curated digital archive exploring Morocco through architecture, zellige, caftan, craftsmanship and photography.
 
-This repository brings together my interest in Moroccan art, photography, cultural heritage, and creative technology.
+## Project principles
 
----
+- Publish only records with a verifiable source.
+- Record creator attribution and image usage rights for every visual item.
+- Preserve regional, historical and cultural context.
+- Do not present illustrative or AI-generated material as documentary evidence.
+- Keep the archive searchable and accessible.
 
-## 🎨 Personal Interests & Creative Vision
+## Current status
 
-![Morocco](https://img.shields.io/badge/Inspired_by-Morocco-C1272D?style=flat-square)
-![Moroccan Art](https://img.shields.io/badge/Interest-Moroccan_Art-8A1538?style=flat-square)
-![Photography](https://img.shields.io/badge/Interest-Photography-365E8D?style=flat-square)
-![Cultural Heritage](https://img.shields.io/badge/Focus-Cultural_Heritage-C49A45?style=flat-square)
-![Creative Technology](https://img.shields.io/badge/Exploring-Creative_Technology-555555?style=flat-square)
+This starter establishes the application structure, category filters, search behaviour and an editorial visual direction. The collection is intentionally empty until source material and rights information have been verified.
 
-A personal space inspired by Morocco, bringing together my interests in:
+## Run locally
 
-- 🇲🇦 Moroccan art, culture, and visual identity
-- 📸 Photography and visual storytelling
-- 🏛️ Cultural heritage, architecture, and craftsmanship
-- 🧵 Traditional caftans, embroidery, and zellige
-- 💻 Creative technology and small experimental projects
+```bash
+npm install
+npm run dev
+```
 
-**Philosophy:** Small projects. Honest experiments. Moroccan inspiration.
+## Quality checks
 
----
+```bash
+npm run lint
+npm run build
+```
 
-*Morocco · Art · Photography · Heritage · Technology*
+## Archive record requirements
+
+Each entry should include a title, category, region, description, image alternative text, source URL and rights statement. Add creator and period information when reliably known.
+
+## Technology
+
+React, TypeScript, Vite, Tailwind CSS and Lucide icons.

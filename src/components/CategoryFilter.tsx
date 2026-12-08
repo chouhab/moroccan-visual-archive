@@ -1,43 +1,27 @@
-import React from 'react';
-import { FocusableItem } from './FocusableItem';
-
-const categories = [
-  'All',
-  'Games',
-  'Social',
-  'Entertainment',
-  'Productivity',
-  'Tools',
-];
+import { ARCHIVE_CATEGORIES } from "../types";
+import type { ArchiveCategory } from "../types";
 
 interface CategoryFilterProps {
-  selected: string;
-  onSelect: (category: string) => void;
+  selected: ArchiveCategory | "All";
+  onSelect: (category: ArchiveCategory | "All") => void;
 }
 
-export const CategoryFilter: React.FC<CategoryFilterProps> = ({
-  selected,
-  onSelect,
-}) => {
+export function CategoryFilter({ selected, onSelect }: CategoryFilterProps) {
+  const options: Array<ArchiveCategory | "All"> = ["All", ...ARCHIVE_CATEGORIES];
+
   return (
-    <div className="flex space-x-4 overflow-x-auto py-4 scrollbar-hide">
-      {categories.map((category) => (
-        <FocusableItem
+    <nav className="category-filter" aria-label="Filter archive by category">
+      {options.map((category) => (
+        <button
+          className={`category-chip${selected === category ? " is-active" : ""}`}
           key={category}
-          onSelect={() => onSelect(category)}
-          focusKey={`category-${category}`}
+          type="button"
+          aria-pressed={selected === category}
+          onClick={() => onSelect(category)}
         >
-          <div
-            className={`px-6 py-4 rounded-xl text-xl transition-all duration-300 ${
-              selected === category
-                ? 'bg-blue-600 text-white'
-                : 'bg-gray-800 text-gray-300 hover:bg-gray-700'
-            }`}
-          >
-            {category}
-          </div>
-        </FocusableItem>
+          {category}
+        </button>
       ))}
-    </div>
+    </nav>
   );
-};
+}
