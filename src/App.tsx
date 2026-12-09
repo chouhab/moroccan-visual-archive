@@ -5,7 +5,7 @@ import { CategoryFilter } from "./components/CategoryFilter";
 import { SearchBar } from "./components/SearchBar";
 import { archiveItems } from "./data/archive";
 import type { ArchiveCategory } from "./types";
-import "./index.css";
+
 
 function App() {
   const [query, setQuery] = useState("");
