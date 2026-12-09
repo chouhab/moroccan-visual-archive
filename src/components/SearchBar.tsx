@@ -7,10 +7,13 @@ interface SearchBarProps {
 
 export function SearchBar({ value, onChange }: SearchBarProps) {
   return (
-    <label className="search-bar">
+    <div className="search-bar">
       <Search aria-hidden="true" size={20} />
-      <span className="sr-only">Search the archive</span>
+      <label className="sr-only" htmlFor="archive-search">
+        Search the archive
+      </label>
       <input
+        id="archive-search"
         type="search"
         value={value}
         onChange={(event) => onChange(event.target.value)}
@@ -26,6 +29,6 @@ export function SearchBar({ value, onChange }: SearchBarProps) {
           <X size={18} />
         </button>
       )}
-    </label>
+    </div>
   );
 }
