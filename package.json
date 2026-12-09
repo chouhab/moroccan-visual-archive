@@ -1,5 +1,5 @@
 {
-  "name": "vite-react-typescript-starter",
+  "packages": {   "": {     "name": "moroccan-visual-archive"   } },
   "private": true,
   "version": "0.0.0",
   "type": "module",
